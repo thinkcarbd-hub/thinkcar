@@ -1,131 +1,120 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THINKCAR BD — Official App Download</title>
-    <style>
-        :root {
-            --primary: #dc2626;
-            --primary-dark: #991b1b;
-            --bg: #0f172a;
-            --card: #1e293b;
-            --text: #f8fafc;
-            --muted: #94a3b8;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-        body {
-            background: radial-gradient(circle at top, #2a0a0a 0%, var(--bg) 60%);
-            color: var(--text);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-        .container {
-            max-width: 480px;
-            width: 100%;
-            background: var(--card);
-            border: 1px solid rgba(220, 38, 38, 0.3);
-            border-radius: 20px;
-            padding: 32px 24px;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-            text-align: center;
-        }
-        .brand-badge {
-            display: inline-block;
-            background: rgba(220, 38, 38, 0.15);
-            color: #fca5a5;
-            border: 1px solid rgba(220, 38, 38, 0.4);
-            padding: 6px 14px;
-            border-radius: 99px;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            margin-bottom: 16px;
-        }
-        h1 { font-size: 26px; font-weight: 800; margin-bottom: 8px; }
-        .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 24px; line-height: 1.5; }
-        .meta-box {
-            display: flex;
-            justify-content: space-around;
-            background: rgba(15, 23, 42, 0.6);
-            border-radius: 12px;
-            padding: 12px;
-            margin-bottom: 24px;
-            border: 1px solid rgba(255, 255, 255, 0.06);
-        }
-        .meta-item span { display: block; font-size: 11px; color: var(--muted); }
-        .meta-item strong { font-size: 14px; color: #fff; }
-        .btn-download {
-            display: block;
-            width: 100%;
-            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
-            color: #fff;
-            text-decoration: none;
-            font-size: 17px;
-            font-weight: 700;
-            padding: 16px 20px;
-            border-radius: 12px;
-            box-shadow: 0 10px 20px rgba(220, 38, 38, 0.35);
-            transition: transform 0.2s, box-shadow 0.2s;
-            margin-bottom: 24px;
-        }
-        .btn-download:hover { transform: translateY(-2px); box-shadow: 0 14px 25px rgba(220, 38, 38, 0.5); }
-        .guide {
-            text-align: left;
-            background: rgba(15, 23, 42, 0.6);
-            padding: 16px;
-            border-radius: 12px;
-            border-left: 3px solid var(--primary);
-        }
-        .guide h3 { font-size: 14px; margin-bottom: 10px; color: #fca5a5; }
-        .guide ol { padding-left: 18px; font-size: 13px; color: var(--muted); line-height: 1.6; }
-        .guide li { margin-bottom: 6px; }
-        .sha-box {
-            margin-top: 16px;
-            font-size: 11px;
-            color: var(--muted);
-            word-break: break-all;
-            background: rgba(0, 0, 0, 0.25);
-            padding: 8px;
-            border-radius: 8px;
-        }
-        .footer { margin-top: 20px; font-size: 12px; color: var(--muted); }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THINKCAR BD - Official App Download</title>
+  <style>
+    :root {
+      --primary: #dc2626;
+      --primary-dark: #991b1b;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      background: radial-gradient(circle at top, #2a0a0a 0%, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 480px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid rgba(220, 38, 38, 0.3);
+      border-radius: 20px;
+      padding: 32px 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      text-align: center;
+    }
+    .brand-badge {
+      display: inline-block;
+      background: rgba(220, 38, 38, 0.15);
+      color: #fca5a5;
+      border: 1px solid rgba(220, 38, 38, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    .subtitle { color: var(--muted); font-size: 14px; line-height: 1.5; margin-bottom: 24px; }
+    .meta-box {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      background: rgba(15, 23, 42, 0.6);
+      border-radius: 14px;
+      padding: 14px 10px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .meta-item span { display: block; font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+    .meta-item strong { font-size: 13px; color: #fff; }
+    .btn-download {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      text-decoration: none;
+      padding: 16px 20px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(220, 38, 38, 0.4);
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn-download:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .guide {
+      text-align: left;
+      margin-top: 26px;
+      background: rgba(15, 23, 42, 0.45);
+      border-radius: 14px;
+      padding: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .guide h3 { font-size: 14px; margin-bottom: 10px; color: #fca5a5; }
+    .guide ol { padding-left: 18px; font-size: 13px; color: var(--muted); line-height: 1.65; }
+    .guide li { margin-bottom: 6px; }
+    .guide strong { color: var(--text); }
+    .sha-box {
+      margin-top: 16px;
+      font-size: 11px;
+      color: var(--muted);
+      word-break: break-all;
+      background: rgba(15, 23, 42, 0.5);
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .footer { margin-top: 20px; font-size: 12px; color: var(--muted); }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <div class="brand-badge">THINKCAR BD</div>
-        <h1>ThinkDiag Lifetime App</h1>
-        <p class="subtitle">অফিসিয়াল ডায়াগনস্টিক সফটওয়্যার ডাউনলোড পোর্টাল। নিচের বাটনে ক্লিক করে সরাসরি অ্যাপটি ডাউনলোড করুন।</p>
+  <div class="container">
+    <div class="brand-badge">THINKCAR BD</div>
+    <h1>ThinkDiag Lifetime App</h1>
+    <p class="subtitle">অফিসিয়াল ডায়াগনস্টিক সফটওয়্যার ডাউনলোড পোর্টাল। নিচের বাটনে ক্লিক করে সরাসরি অ্যাপটি ডাউনলোড করুন।</p>
 
-        <div class="meta-box">
-            <div class="meta-item"><span>ভার্সন</span><strong>v1.0 Lifetime</strong></div>
-            <div class="meta-item"><span>ফাইল সাইজ</span><strong>89.9 MB</strong></div>
-            <div class="meta-item"><span>প্ল্যাটফর্ম</span><strong>Android APK</strong></div>
-        </div>
-
-        <a href="https://github.com/thinkcarbd-hub/thinkcar/releases/download/v1.0/thinkcarlifetimemm.apk" class="btn-download">
-            ⬇️ এপিকে ডাউনলোড করুন (89.9 MB)
-        </a>
-
-        <div class="guide">
-            <h3>📲 ডাউনলোড ও ইনস্টল করার নিয়ম:</h3>
-            <ol>
-                <li><strong>এপিকে ডাউনলোড করুন</strong> বাটনে ক্লিক করুন এবং ৮৯.৯ MB ফাইলটি পুরোপুরি ডাউনলোড হওয়া পর্যন্ত অপেক্ষা করুন।</li>
-                <li>ইনস্টল করার আগে <strong>Google Play Store</strong> খুলুন &gt; ওপরের <strong>Profile</strong> আইকনে চাপুন &gt; <strong>Play Protect</strong> &gt; ওপরের <strong>Settings (গিয়ার আইকন)</strong>-এ গিয়ে <strong>Scan apps with Play Protect</strong> সাময়িকভাবে বন্ধ (Off) করুন।</li>
-                <li>ডাউনলোড হওয়া ফাইলটি ওপেন করে ব্রাউজারের জন্য <strong>Allow from this source</strong> চালু করুন এবং <strong>Install</strong> চাপুন।</li>
-                <li>সফটওয়্যারটি ইনস্টল হয়ে গেলে পুনরায় <strong>Play Protect</strong>-এ গিয়ে <strong>Scan apps with Play Protect</strong> চালু (On) করে দিন।</li>
-            </ol>
-        </div>
-
-        <div class="sha-box">
-            <strong>SHA-256:</strong> 2b63c153b82beb84e259b8e8fd64501eed316a2b26435cbff9956854a8ffa323
-        </div>
-
-        <div class="footer">&copy; 2026 THINKCAR BD • Savar, Dhaka</div>
+    <div class="meta-box">
+      <div class="meta-item"><span>ভার্সন</span><strong>v1.0 Lifetime</strong></div>
+      <div class="meta-item"><span>ফাইল সাইজ</span><strong>89.9 MB</strong></div>
+      <div class="meta-item"><span>প্ল্যাটফর্ম</span><strong>Android APK</strong></div>
     </div>
-</body>
-</html>
+
+    <a href="https://github.com/thinkcarbd-hub/thinkcar/releases/download/v1.0/thinkcarlifetimemmm.apk" class="btn-download">
+      ⬇ এপিকে ডাউনলোড করুন (89.9 MB)
+    </a>
+
+    <div class="guide">
+      <h3>📋 ডাউনলোড ও ইনস্টল করার নিয়ম:</h3>
+      <ol>
+        <li><strong>এপিকে ডাউনলোড করুন</strong> বাটনে ক্লিক করুন এবং ৮৯.৯ MB ফাইলটি পুরোপুরি ডাউনলোড হওয়া পর্যন্ত অপেক্ষা করুন।</li>
+        <li>ইনস্টল করার আগে <strong>Google Play Store</strong> খুলুন &gt; ওপরের <strong>Profile
